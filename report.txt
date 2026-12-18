@@ -1,0 +1,1 @@
+SERVER LOG REPORT\nTotal lines: 1\nTotal words: 94\nTotal characters: 911\nINFO: 1\nWARNING: 1\nERROR: 1\nTop 5 words: [('INFO', 12), ('WARNING', 4), ('ERROR', 4), ('Server', 3), ('completed\\n2026-12-01', 3)]\n
